@@ -25,7 +25,7 @@ defineSlots<Slots>();
   grid-template-areas: 'content';
 }
 
-.u-aspect-ratio > :deep(*) {
+.u-aspect-ratio > :slotted(*) {
   min-width: 0;
   min-height: 0;
   grid-area: content;
