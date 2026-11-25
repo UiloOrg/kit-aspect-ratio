@@ -1,6 +1,6 @@
 {
   "name": "@uilo/kit-aspect-ratio",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Uilo base-vue 宽高比容器",
   "type": "module",
   "main": "./dist/index.js",
@@ -19,7 +19,9 @@
     "examplesOrder": [
       "BasicDemo",
       "RatiosDemo"
-    ]
+    ],
+    "name": "UAspectRatio",
+    "since": "0.1.0"
   },
   "scripts": {
     "build": "vite build && vue-tsc --declaration --emitDeclarationOnly --outDir dist",

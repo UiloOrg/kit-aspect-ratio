@@ -1,4 +1,6 @@
 {
+  "meta.title": "宽高比容器",
+  "meta.description": "按固定宽高比约束内容区域，宽度随容器变化，高度自动计算。",
   "examples.BasicDemo": "基础用法",
   "examples.RatiosDemo": "常见比例"
 }
