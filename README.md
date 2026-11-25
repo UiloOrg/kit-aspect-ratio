@@ -1,22 +1,22 @@
-# UAspectRatio 宽高比容器
+# UAspectRatio Aspect ratio
 
-简体中文 | [English](https://github.com/UiloOrg/kit-aspect-ratio/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-aspect-ratio/blob/main/README.zh-CN.md)
 
-> 自动生成，请修改 `src/*.types.ts`（或组件 `<script>` 块）的 TSDoc 或 `src/meta.ts` 后运行 `pnpm docs:gen`。
+> Auto-generated. Edit TSDoc in `src/*.types.ts` (or the component `<script>` block) or `src/meta.ts`, then run `pnpm docs:gen`.
 
-按固定宽高比约束内容区域，宽度随容器变化，高度自动计算。
+Constrains content to a fixed aspect ratio; height follows the container width.
 
-- 分类：布局
-- 起始版本：0.1.0
-- 仓库：[UiloOrg/kit-aspect-ratio](https://github.com/UiloOrg/kit-aspect-ratio)
+- Category：Layout
+- Since：0.1.0
+- Repository：[UiloOrg/kit-aspect-ratio](https://github.com/UiloOrg/kit-aspect-ratio)
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-aspect-ratio
 ```
 
-## 使用
+## Usage
 
 ```vue
 <script setup lang="ts">
@@ -44,22 +44,22 @@ import { UAspectRatio } from '@uilo/kit-aspect-ratio';
 </style>
 ```
 
-## 示例
+## Examples
 
-- `BasicDemo.vue`：基础用法
-- `RatiosDemo.vue`：常见比例
+- `BasicDemo.vue`: Basic usage
+- `RatiosDemo.vue`: Common ratios
 
 ## API
 
-### 属性
+### Props
 
-| 属性     | 类型     | 默认值   | 说明                |
-| -------- | -------- | -------- | ------------------- |
-| `ratio?` | `number` | `16 / 9` | 宽高比（宽 ÷ 高）。 |
-| `tag?`   | `string` | `'div'`  | 根元素标签。        |
+| Prop     | Type     | Default  | Description                    |
+| -------- | -------- | -------- | ------------------------------ |
+| `ratio?` | `number` | `16 / 9` | Aspect ratio (width / height). |
+| `tag?`   | `string` | `'div'`  | Root element tag.              |
 
-### 插槽
+### Slots
 
-| 插槽      | 参数 | 说明               |
-| --------- | ---- | ------------------ |
-| `default` | —    | 填充比例框的内容。 |
+| Slot      | Payload | Description                    |
+| --------- | ------- | ------------------------------ |
+| `default` | —       | Content filling the ratio box. |
