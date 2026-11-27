@@ -9,6 +9,7 @@ Constrains content to a fixed aspect ratio; height follows the container width.
 - Category：Layout
 - Since：0.1.0
 - Repository：[UiloOrg/kit-aspect-ratio](https://github.com/UiloOrg/kit-aspect-ratio)
+- Documentation：[uilo.dev/components/aspect-ratio](https://uilo.dev/components/aspect-ratio)
 
 ## Install
 
@@ -17,6 +18,14 @@ pnpm add @uilo/kit-aspect-ratio
 ```
 
 ## Usage
+
+```ts
+import { UAspectRatio } from '@uilo/kit-aspect-ratio';
+```
+
+## Examples
+
+### Basic usage
 
 ```vue
 <script setup lang="ts">
@@ -44,10 +53,48 @@ import { UAspectRatio } from '@uilo/kit-aspect-ratio';
 </style>
 ```
 
-## Examples
+### Common ratios
 
-- `BasicDemo.vue`: Basic usage
-- `RatiosDemo.vue`: Common ratios
+```vue
+<script setup lang="ts">
+import { UAspectRatio } from '@uilo/kit-aspect-ratio';
+
+const ratios = [
+  { label: '4 : 3', ratio: 4 / 3 },
+  { label: '1 : 1', ratio: 1 },
+  { label: '21 : 9', ratio: 21 / 9 },
+];
+</script>
+
+<template>
+  <div class="ratios-demo">
+    <UAspectRatio v-for="item in ratios" :key="item.label" :ratio="item.ratio" class="ratio">
+      <div class="ratio__content">{{ item.label }}</div>
+    </UAspectRatio>
+  </div>
+</template>
+
+<style scoped>
+.ratios-demo {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--uilo-space-4);
+}
+
+.ratio {
+  flex: 1;
+  border-radius: var(--uilo-radius-lg);
+  background: var(--uilo-color-bg-subtle);
+}
+
+.ratio__content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--uilo-color-text-secondary);
+}
+</style>
+```
 
 ## API
 
