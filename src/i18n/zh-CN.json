@@ -1,6 +1,10 @@
 {
   "meta.title": "宽高比容器",
   "meta.description": "按固定宽高比约束内容区域，宽度随容器变化，高度自动计算。",
+  "props.ratio": "宽高比（宽 ÷ 高）；非正数回退为 1。",
+  "props.tag": "根元素标签。",
+  "props.fit": "直接子级图片/视频/画布的填充方式；不传时不干预子级样式。",
+  "slots.default": "填充比例框的内容。",
   "examples.BasicDemo": "基础用法",
   "examples.RatiosDemo": "常见比例"
 }

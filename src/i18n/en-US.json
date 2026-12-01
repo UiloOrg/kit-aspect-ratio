@@ -1,8 +1,9 @@
 {
   "meta.title": "Aspect ratio",
   "meta.description": "Constrains content to a fixed aspect ratio; height follows the container width.",
-  "props.ratio": "Aspect ratio (width / height).",
+  "props.ratio": "Aspect ratio (width / height); non-positive values fall back to 1.",
   "props.tag": "Root element tag.",
+  "props.fit": "Fit applied to direct img/video/canvas children; omitted by default.",
   "slots.default": "Content filling the ratio box.",
   "examples.BasicDemo": "Basic usage",
   "examples.RatiosDemo": "Common ratios"

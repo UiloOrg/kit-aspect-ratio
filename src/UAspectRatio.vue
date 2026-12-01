@@ -11,6 +11,11 @@ export interface UAspectRatioProps {
    * @default 'div'
    */
   tag?: string;
+  /**
+   * 直接子级图片/视频/画布的填充方式；不传时不干预子级样式。
+   * @en Fit applied to direct img/video/canvas children; omitted by default.
+   */
+  fit?: 'cover' | 'contain' | 'fill' | 'none';
 }
 
 /** 共享插槽。 */
@@ -21,6 +26,8 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { computed } from 'vue';
+
 const props = withDefaults(defineProps<UAspectRatioProps>(), {
   ratio: 16 / 9,
   tag: 'div',
@@ -29,10 +36,18 @@ const props = withDefaults(defineProps<UAspectRatioProps>(), {
 defineOptions({ name: 'UAspectRatio' });
 
 defineSlots<Slots>();
+
+const safeRatio = computed(() =>
+  Number.isFinite(props.ratio) && props.ratio > 0 ? props.ratio : 1,
+);
+const rootStyle = computed<Record<string, string>>(() => ({
+  aspectRatio: String(safeRatio.value),
+  ...(props.fit ? { '--u-aspect-ratio-fit': props.fit } : {}),
+}));
 </script>
 
 <template>
-  <component :is="tag" class="u-aspect-ratio" :style="{ aspectRatio: String(props.ratio) }">
+  <component :is="tag" class="u-aspect-ratio" :class="{ 'has-media-fit': fit }" :style="rootStyle">
     <slot />
   </component>
 </template>
@@ -49,5 +64,13 @@ defineSlots<Slots>();
   min-width: 0;
   min-height: 0;
   grid-area: content;
+}
+
+.u-aspect-ratio.has-media-fit :slotted(img),
+.u-aspect-ratio.has-media-fit :slotted(video),
+.u-aspect-ratio.has-media-fit :slotted(canvas) {
+  width: 100%;
+  height: 100%;
+  object-fit: var(--u-aspect-ratio-fit);
 }
 </style>
