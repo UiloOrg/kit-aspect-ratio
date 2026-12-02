@@ -26,12 +26,14 @@ export interface Slots {
 </script>
 
 <script setup lang="ts">
+import { useComponentProps } from '@uilo/kit-config';
 import { computed } from 'vue';
 
-const props = withDefaults(defineProps<UAspectRatioProps>(), {
+const rawProps = withDefaults(defineProps<UAspectRatioProps>(), {
   ratio: 16 / 9,
   tag: 'div',
 });
+const props = useComponentProps('UAspectRatio', rawProps);
 
 defineOptions({ name: 'UAspectRatio' });
 
