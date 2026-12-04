@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { UImage } from '@uilo/kit-image';
+
 import { UAspectRatio } from '@uilo/kit-aspect-ratio';
 
 const image = `data:image/svg+xml,${encodeURIComponent(
@@ -17,7 +19,12 @@ const image = `data:image/svg+xml,${encodeURIComponent(
     <section class="demo-item">
       <h3 class="demo-item__title">Media fit</h3>
       <UAspectRatio :ratio="16 / 9" fit="cover" class="ratio-demo">
-        <img :src="image" alt="Blue-green gradient sample" class="ratio-demo__media" />
+        <UImage
+          :src="image"
+          alt="Blue-green gradient sample"
+          fit="cover"
+          class="ratio-demo__media"
+        />
       </UAspectRatio>
     </section>
   </div>
@@ -45,6 +52,11 @@ const image = `data:image/svg+xml,${encodeURIComponent(
 .ratio-demo {
   border-radius: var(--uilo-radius-lg);
   background: var(--uilo-color-bg-subtle);
+}
+
+.ratio-demo__media {
+  width: 100%;
+  height: 100%;
 }
 
 .ratio-demo__content {
