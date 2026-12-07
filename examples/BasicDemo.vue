@@ -29,7 +29,7 @@ const image = `data:image/svg+xml,${encodeURIComponent(
 .example-stack {
   display: grid;
   gap: var(--uilo-space-4);
-  max-width: 640px;
+  max-width: var(--uilo-size-640);
 }
 
 .demo-item {
