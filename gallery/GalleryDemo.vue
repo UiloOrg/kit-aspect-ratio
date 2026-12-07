@@ -13,7 +13,7 @@ import { UAspectRatio } from '@uilo/kit-aspect-ratio';
 <style scoped>
 .gallery-demo {
   box-sizing: border-box;
-  width: 180px;
+  width: calc(180 * var(--uilo-unit));
   padding: var(--uilo-space-3);
   border-radius: var(--uilo-radius-lg);
   background: var(--uilo-color-bg-surface);
