@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
+    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+  </picture>
+</p>
+
 # UAspectRatio Aspect ratio
 
 English | [简体中文](https://github.com/UiloOrg/kit-aspect-ratio/blob/main/README.zh-CN.md)
@@ -64,7 +71,7 @@ const image = `data:image/svg+xml,${encodeURIComponent(
 .example-stack {
   display: grid;
   gap: var(--uilo-space-4);
-  max-width: 640px;
+  max-width: var(--uilo-size-640);
 }
 
 .demo-item {
