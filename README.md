@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-aspect-ratio/blob/main/R
 
 Constrains content to a fixed aspect ratio; height follows the container width.
 
-- Category：Layout
-- Since：0.1.0
-- Repository：[UiloOrg/kit-aspect-ratio](https://github.com/UiloOrg/kit-aspect-ratio)
-- Documentation：[uilo.dev/components/aspect-ratio](https://uilo.dev/components/aspect-ratio)
+- Category: Layout
+- Since: 0.1.0
+- Repository: [UiloOrg/kit-aspect-ratio](https://github.com/UiloOrg/kit-aspect-ratio)
+- Documentation: [uiloorg.github.io/kit/components/aspect-ratio](https://uiloorg.github.io/kit/components/aspect-ratio)
 
 ## Install
 

@@ -16,7 +16,7 @@
 - 分类：布局
 - 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-aspect-ratio](https://github.com/UiloOrg/kit-aspect-ratio)
-- 文档：[uilo.dev/zh-CN/components/aspect-ratio](https://uilo.dev/zh-CN/components/aspect-ratio)
+- 文档：[uiloorg.github.io/kit/zh-CN/components/aspect-ratio](https://uiloorg.github.io/kit/zh-CN/components/aspect-ratio)
 
 ## 安装
 
