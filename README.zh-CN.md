@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-aspect-ratio/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 按固定宽高比约束内容区域，宽度随容器变化，高度自动计算。
 
 - 分类：布局
