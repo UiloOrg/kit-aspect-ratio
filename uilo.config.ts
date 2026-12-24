@@ -11,7 +11,6 @@ export default defineUiloConfig({
       siteId: 'kit',
       sitePath: 'components/aspect-ratio',
       category: { 'zh-CN': '布局', 'en-US': 'Layout' },
-      since: '0.1.0',
       examplesOrder: ['BasicDemo', 'RatiosDemo'],
       readmeBanner: {
         light: './assets/uilo-kit-lockup.svg',

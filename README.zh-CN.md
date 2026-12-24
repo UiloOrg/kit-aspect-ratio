@@ -12,7 +12,6 @@
 按固定宽高比约束内容区域，宽度随容器变化，高度自动计算。
 
 - 分类：布局
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-aspect-ratio](https://github.com/UiloOrg/kit-aspect-ratio)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/aspect-ratio](https://uiloorg.github.io/kit/zh-CN/components/aspect-ratio)
 
