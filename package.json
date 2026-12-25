@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-aspect-ratio",
   "version": "1.0.0",
-  "description": "Uilo base-vue 宽高比容器",
+  "description": "Aspect ratio container for Uilo base-vue",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
